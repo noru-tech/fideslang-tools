@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format is based on
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-11
+
 ### Changed
 - CI actions bumped: `github/codeql-action` 4.39.0 (`init`, `analyze` and `upload-sarif` together),
   `actions/upload-artifact` 7.0.2, `actions/download-artifact` 8.0.2, `crate-ci/typos` 1.51.1,
@@ -14,9 +16,9 @@ All notable changes to this project are documented here. The format is based on
 - Dependabot also watches Cargo dependencies: one weekly PR for minor and patch updates, a separate
   PR for each major update.
 - README: the SARIF upload example uses `github/codeql-action/upload-sarif@v4`.
-- YAML parsing and serialization moved to `serde-saphyr` 2.0, built without its new `comments`
-  feature (`fl` never reads YAML comments; skipping them makes parsing faster). `serde_json` 1.0.154
-  and other lockfile updates.
+- YAML parsing and serialization moved to `serde-saphyr` 3.0, built without its `comments` feature
+  (`fl` never reads YAML comments; skipping them makes parsing faster). Directory traversal moved
+  to `walkdir` 3.1. `serde_json` 1.0.157 and other lockfile updates.
 
 ## [0.2.0] - 2026-10-01
 
@@ -129,6 +131,7 @@ All notable changes to this project are documented here. The format is based on
 - Shell completions (`fl completions`) and man pages (`fl manpage`).
 
 [Unreleased]: https://github.com/noru-tech/fideslang-tools/compare/v0.2.0...HEAD
+[0.2.1]: https://github.com/noru-tech/fideslang-tools/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/noru-tech/fideslang-tools/compare/v0.1.3...v0.2.0
 [0.1.3]: https://github.com/noru-tech/fideslang-tools/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/noru-tech/fideslang-tools/compare/v0.1.1...v0.1.2
