@@ -6,6 +6,10 @@ All notable changes to this project are documented here. The format is based on
 
 ## [Unreleased]
 
+### Changed
+
+- Dependencies: `serde-saphyr` 3.1 and lockfile refreshes; `github/codeql-action` 4.39.7 in CI.
+
 ## [0.2.1] - 2026-12-11
 
 ### Changed
